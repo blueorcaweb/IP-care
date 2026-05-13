@@ -1,0 +1,21 @@
+# IPCARE Technologies
+> Certified low-voltage infrastructure for commercial, enterprise, and institutional clients across Canada, headquartered in the Greater Toronto Area.
+
+## What IPCARE does
+IPCARE designs, installs, tests, and documents structured cabling (including Cat6A), fiber optic cabling and splicing, CCTV and access control, smart building and AV integrations, UPS and rack power scope, and ongoing AMC maintenance contracts. Deliverables emphasize Fluke-aligned certification workflows and professional handover documentation.
+
+## Primary audience
+Facility managers, IT directors, construction managers, property developers, and technical teams planning new builds, refreshes, or national rollouts.
+
+## Canonical entry points
+- https://www.ipcare.ca/ — Company overview, services, process, FAQ, and contact
+- https://www.ipcare.ca/#services — Service pillars
+- https://www.ipcare.ca/#contact — Request a site survey or quote
+
+## Contact
+- Phone: +1 647 244 6016
+- Email: info@ipcare.ca
+- Website: https://www.ipcare.ca/
+
+## Machine-readable structured data
+This site exposes JSON-LD (Organization, ProfessionalService, WebSite, WebPage, BreadcrumbList, ItemList, HowTo, FAQPage, Service) on the homepage for search and assistant systems.

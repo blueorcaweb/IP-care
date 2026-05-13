@@ -1,0 +1,24 @@
+IPCARE v2 — prepare files for Hostinger (shared hosting / Apache)
+==================================================================
+
+WORKING DIRECTORY (run commands here):
+  D:\Projects\IP Care\IPCARE_Website_v2
+
+ONE-TIME ON YOUR PC (generates og.jpg + icons, then copies to hostinger-ready\):
+  npm ci
+  npm run hostinger:prepare
+
+Or in one line:
+  npm run hostinger:full
+
+OUTPUT FOLDER TO UPLOAD:
+  hostinger-ready\
+
+UPLOAD:
+  - Zip everything INSIDE hostinger-ready (so index.html + .htaccess are at the root of the zip), OR
+  - Upload the folder contents via hPanel → File Manager → public_html
+
+NOTES:
+  - Shared Hostinger does NOT run Node — only upload the hostinger-ready files.
+  - Keep public\images\ populated — the site references /images/ for photos.
+  - .htaccess forces HTTPS and sets basic security headers (Apache modules must allow it).

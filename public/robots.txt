@@ -1,0 +1,8 @@
+# https://www.ipcare.ca/
+User-agent: *
+Allow: /
+
+# Optional: machine-readable site summary for LLM / assistant crawlers (see https://llmstxt.org/)
+# https://www.ipcare.ca/llms.txt
+
+Sitemap: https://www.ipcare.ca/sitemap.xml

@@ -1,0 +1,21 @@
+{
+  "name": "ipcare-website-v2",
+  "version": "2.0.0",
+  "private": true,
+  "description": "IPCARE Technologies marketing site",
+  "main": "server.js",
+  "scripts": {
+    "build": "node scripts/generate-assets.mjs",
+    "start": "node server.js",
+    "dev": "node server.js",
+    "hostinger:prepare": "npm run build && node scripts/export-hostinger.mjs",
+    "hostinger:full": "npm ci && npm run hostinger:prepare",
+    "deploy:hostinger": "npm run hostinger:full"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.5"
+  }
+}
